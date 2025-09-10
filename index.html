@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thông tin cá nhân - Ngô Tiến Đạt</title>
+    <link rel="stylesheet" href="asseets/css/main.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="grid">
+          <div class="profile">
+            <div class="avatar" id="avatar">
+              <img src="asseets/images/avt.jpg" alt="" />
+            </div>
+            <div class="info">
+              <div style="font-weight: 700; font-size: 16px" id="namePreview">
+                Ngô Tiến Đạt
+              </div>
+              <div class="small" id="jobPreview">Nam • Việt Nam</div>
+            </div>
+          </div>
+
+          <div>
+            <form id="profileForm">
+              <div class="row">
+                <div>
+                  <label>Họ và tên</label>
+                  <input
+                    type="text"
+                    name="fullname"
+                    id="fullname"
+                    value="Ngô Tiến Đạt"
+                    disabled
+                  />
+                </div>
+                <div>
+                  <label>Ngày sinh</label>
+                  <input
+                    type="date"
+                    name="dob"
+                    id="dob"
+                    value="2002-02-28"
+                    disabled
+                  />
+                </div>
+              </div>
+
+              <div class="row" style="margin-top: 12px">
+                <div>
+                  <label>Giới tính</label>
+                  <select name="gender" id="gender" disabled>
+                    <option value="Nam" selected>Nam</option>
+                  </select>
+                </div>
+                <div>
+                  <label>Quốc tịch</label>
+                  <input
+                    type="text"
+                    name="nationality"
+                    id="nationality"
+                    value="Việt Nam"
+                    disabled
+                  />
+                </div>
+              </div>
+
+              <!-- <div style="margin-top: 12px">
+                <label>Số CMND / CCCD / Hộ chiếu</label>
+                <input
+                  type="text"
+                  name="idnum"
+                  id="idnum"
+                  value="0123456789"
+                  disabled
+                />
+              </div> -->
+
+              <div style="margin-top: 12px">
+                <label>Địa chỉ</label>
+                <textarea name="address" id="address" disabled>
+80 Xuân Phương, Nam Từ Liêm, Hà Nội</textarea
+                >
+              </div>
+
+              <div class="row" style="margin-top: 12px">
+                <div>
+                  <label>Số điện thoại</label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    id="phone"
+                    value="0377785202"
+                    disabled
+                  />
+                </div>
+                <div>
+                  <label>Email</label>
+                  <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    value="ngotiendat2k02@gmail.com"
+                    disabled
+                  />
+                </div>
+              </div>
+
+              <div class="row" style="margin-top: 12px">
+                <div>
+                  <label>Trường học</label>
+                  <input
+                    type="text"
+                    name="school"
+                    id="school"
+                    value="Đại học Giao Thông Vận Tải"
+                    disabled
+                  />
+                </div>
+                <div>
+                  <label>Chuyên ngành học</label>
+                  <input
+                    type="text"
+                    name="major"
+                    id="major"
+                    value="Khoa học máy tính"
+                    disabled
+                  />
+                </div>
+              </div>
+
+              <div style="margin-top: 12px">
+                <label>Tình trạng hôn nhân</label>
+                <select id="marital" name="marital" disabled>
+                  <option value="Độc thân" selected>Độc thân</option>
+                  <option value="Đã kết hôn">Đã kết hôn</option>
+                  <option value="Khác">Khác</option>
+                </select>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
